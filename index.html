@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coin Toss Simulator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Coin Toss Simulator</h1>
+        <p>Flip the coin and get your result!</p>
+
+        <div class="coin" id="coin">?</div>
+
+        <h2 id="result">Ready to Toss?</h2>
+
+        <button onclick="tossCoin()">Toss Coin</button>
+        <button onclick="resetGame()" class="reset">Reset</button>
+
+        <div class="stats">
+            <h2>Statistics</h2>
+
+            <p>Total Tosses: <span id="total">0</span></p>
+            <p>Heads Count: <span id="heads">0</span></p>
+            <p>Tails Count: <span id="tails">0</span></p>
+
+            <p>Heads Percentage: <span id="headsPercent">0%</span></p>
+            <div class="bar">
+                <div id="headsBar" class="heads-bar"></div>
+            </div>
+
+            <p>Tails Percentage: <span id="tailsPercent">0%</span></p>
+            <div class="bar">
+                <div id="tailsBar" class="tails-bar"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
